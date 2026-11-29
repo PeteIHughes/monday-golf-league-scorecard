@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1f6b3b" />
+    <title>Monday Golf League - Card</title>
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="grid.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div>
+          <h1>Full Scorecard</h1>
+        </div>
+        <nav class="header-actions" aria-label="Scorecard Views">
+          <a href="index.html" class="nav-link">Match</a>
+          <a href="hole.html" class="nav-link">Hole</a>
+          <a href="grid.html" class="nav-link active">Card</a>
+          <button id="clearBtn" type="button" class="btn btn-red-dark">
+            Clear
+          </button>
+        </nav>
+      </header>
+
+      <section class="match-banner" aria-label="Selected Match Info">
+        <div class="banner-left">
+          <span id="weekBadge" class="meta-chip">Week 1</span>
+          <span id="courseBadge" class="meta-chip">Lake Front</span>
+        </div>
+        <div id="matchupText" class="matchup-text"></div>
+      </section>
+
+      <section class="grid-card" aria-label="9-Hole Scorecard Grid">
+        <div class="grid-scroll">
+          <table class="score-grid">
+            <thead>
+              <tr id="gridHeaderRow">
+                <th class="player-col-hole">Hole</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="parGridRow" class="par-row">
+                <th class="player-col-par">Par</th>
+              </tr>
+              <tr id="siGridRow" class="par-row">
+                <th class="player-col-si">Stroke Index</th>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr id="holeResultRow" class="par-row">
+                <th class="player-col-result">Hole Result</th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <div class="team-summary">
+        <div class="team-stat">
+          <span id="teamALabel">Team A</span>
+        </div>
+        <div class="team-stat">
+          <span>Match Points</span>
+          <strong id="matchPointsSummary">0 / 0</strong>
+        </div>
+        <div class="team-stat">
+          <span>Match Result</span>
+          <strong id="matchResultsSummary">0 / 0</strong>
+        </div>
+        <div class="team-stat">
+          <span id="teamBLabel">Team B</span>
+        </div>
+      </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="grid.js"></script>
+  </body>
+</html>

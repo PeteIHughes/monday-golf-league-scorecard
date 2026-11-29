@@ -1,0 +1,254 @@
+.grid-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.grid-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.score-grid {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.score-grid th,
+.score-grid td {
+  border: 1px solid var(--line);
+  padding: 4px 2px;
+}
+
+.score-grid thead th {
+  background: var(--soft);
+  font-size: 1.02rem;
+  font-weight: 800;
+  padding: 6px 2px;
+}
+
+.par-row td,
+.par-row th {
+  background: #f5f8f6;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.player-col-hole,
+.player-col-par,
+.player-col-si {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 108px;
+  max-width: 120px;
+  text-align: left !important;
+  padding-left: 8px !important;
+  background: var(--card);
+}
+
+.player-col-result {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 108px;
+  max-width: 120px;
+  text-align: left !important;
+  padding-left: 8px !important;
+  background: var(--card);
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+}
+
+.player-col {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 108px;
+  max-width: 120px;
+  text-align: left !important;
+  padding-left: 8px !important;
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 70px;
+}
+
+thead .player-col {
+  background: var(--soft);
+}
+.par-row .player-col {
+  background: #f5f8f6;
+}
+
+.grid-player-name {
+  margin-top: 1px;
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.grid-team-tag {
+  margin-bottom: 2px;
+  margin-right: 10px;
+  display: inline-block;
+  font-size: 0.9em;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 8px;
+}
+
+.tag-a {
+  background: var(--team-a-bg);
+  color: var(--team-a);
+}
+.tag-b {
+  background: var(--team-b-bg);
+  color: var(--team-b);
+}
+
+.hole-input {
+  width: 38px;
+  height: 40px;
+  border: 1px solid #b6c4ba;
+  border-radius: 7px;
+  text-align: center;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+.hole-input:focus {
+  outline: 2px solid var(--green);
+  border-color: var(--green);
+}
+
+.par-input {
+  width: 34px;
+  height: 26px;
+  border: 1px solid #c5d1c8;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: #ffffff;
+}
+
+.gross-tot,
+.net-tot {
+  min-width: 82px;
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.gross-label {
+  border: none !important;
+}
+
+.gross-diff,
+.net-diff {
+  font-weight: 800;
+  font-size: 0.84rem;
+}
+
+.team-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  place-items: center;
+}
+
+.score-td {
+  width: 1px;
+}
+
+.score-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.tot-div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2px;
+  max-width: 50px;
+  margin-left: 8px;
+}
+
+.gross-tot,
+.gross-diff,
+.net-tot,
+.net-diff {
+  border: none !important;
+  padding: 2px 2px !important;
+}
+
+.gross-label,
+.gross-tot,
+.gross-diff {
+  margin-top: 16px !important;
+}
+
+.net-label,
+.net-tot,
+.net-diff {
+  margin-top: 12px !important;
+}
+
+.score-div span {
+  white-space: nowrap;
+}
+
+.summary-box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.team-a-box {
+  border-left: 5px solid var(--team-a);
+}
+.team-b-box {
+  border-left: 5px solid var(--team-b);
+}
+
+.sum-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.sum-val {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.score-grid td .net-hole-cell {
+  border: none;
+  padding: 3px 3px;
+}
+
+.net {
+  float: left;
+}
+
+.dot {
+  min-width: 20px;
+  float: right;
+}

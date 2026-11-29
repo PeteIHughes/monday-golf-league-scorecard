@@ -1,0 +1,274 @@
+.overview-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px;
+}
+
+.overview-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.overview-totals {
+  color: var(--ink);
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 4px;
+}
+
+.ov-cell {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f8faf9;
+  padding: 4px 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.ov-cell.selected {
+  border: 2px solid var(--green);
+  background: var(--soft);
+}
+
+.ov-hole {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--muted);
+  line-height: 1;
+}
+.ov-par {
+  font-size: 0.64rem;
+  color: var(--muted);
+  line-height: 1;
+}
+
+.ov-dots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin-top: 2px;
+  width: 100%;
+  padding: 0 2px;
+}
+
+.ov-mini {
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  border-radius: 3px;
+}
+
+.ov-mini.a {
+  background: var(--team-a-bg);
+  color: var(--team-a);
+}
+.ov-mini.b {
+  background: var(--team-b-bg);
+  color: var(--team-b);
+}
+
+.focus-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.focus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.focus-title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hole-pill {
+  background: var(--soft);
+  color: var(--green-dark);
+  font-size: 1rem;
+  font-weight: 800;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.par-pill {
+  background: #f4f7f5;
+  border: 1px solid var(--line);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.player-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.player-row-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fcfdfb;
+}
+
+.player-meta {
+  min-width: 0;
+}
+
+.player-title {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.team-pill-a {
+  color: var(--team-a);
+  background: var(--team-a-bg);
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+
+.team-pill-b {
+  color: var(--team-b);
+  background: var(--team-b-bg);
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+
+.score-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.step-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.step-btn:active {
+  background: #cfe0d4;
+}
+
+.score-num-input {
+  width: 52px;
+  height: 48px;
+  border-radius: 12px;
+  border: 2px solid var(--line);
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+.score-num-input:focus {
+  outline: none;
+  border-color: var(--green);
+}
+
+.hole-nav {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.nav-btn {
+  min-height: 46px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-nav {
+  background: var(--green);
+  border-color: var(--green);
+  color: #ffffff;
+}
+
+.standings-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.totals-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.standing-item {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #fafcfb;
+}
+
+.standing-name {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.standing-score {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 3px;
+  font-size: 0.92rem;
+  font-weight: 800;
+}

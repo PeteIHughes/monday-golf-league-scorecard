@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1f6b3b" />
+    <title>Monday Golf League - Hole</title>
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="hole.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div>
+          <h1>Hole By Hole</h1>
+        </div>
+        <nav class="header-actions" aria-label="Scorecard Views">
+          <a href="index.html" class="nav-link">Match</a>
+          <a href="hole.html" class="nav-link active">Hole</a>
+          <a href="grid.html" class="nav-link">Card</a>
+          <button id="clearBtn" type="button" class="btn btn-red-dark">
+            Clear
+          </button>
+        </nav>
+      </header>
+
+      <section class="match-banner" aria-label="Selected Match Info">
+        <div class="banner-left">
+          <span id="weekBadge" class="meta-chip">Week 1</span>
+          <span id="courseBadge" class="meta-chip">Lake Front</span>
+        </div>
+        <div id="matchupText" class="matchup-text"></div>
+      </section>
+
+      <section class="overview-card" aria-label="9-Hole Overview">
+        <div class="overview-head">
+          <span>9-Hole Overview (tap hole)</span>
+          <span id="overviewTotals" class="overview-totals"></span>
+        </div>
+        <div id="overviewGrid" class="overview-grid"></div>
+      </section>
+
+      <section class="focus-card" aria-live="polite">
+        <div class="focus-header">
+          <div class="focus-title-group">
+            <span id="activeHoleBadge" class="hole-pill">Hole 1</span>
+            <span id="activeHoleParBadge" class="par-pill">Par 4</span>
+            <span id="activeHoleSiBadge" class="par-pill">SI 1</span>
+          </div>
+        </div>
+
+        <div id="playerRows" class="player-rows"></div>
+
+        <div class="hole-nav">
+          <button id="prevHoleBtn" type="button" class="nav-btn">← Prev</button>
+          <button id="nextHoleBtn" type="button" class="nav-btn primary-nav">
+            Next Hole →
+          </button>
+        </div>
+      </section>
+
+      <section class="standings-card" aria-label="9-Hole Standings">
+        <div id="playerTotalsList" class="totals-list"></div>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="hole.js"></script>
+  </body>
+</html>
